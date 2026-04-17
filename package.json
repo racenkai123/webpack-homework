@@ -1,7 +1,7 @@
 {
   "name": "week13-project",
   "version": "1.0.0",
-  "description": "",
+  "description": "��#\u0000 \u0000w\u0000e\u0000b\u0000p\u0000a\u0000c\u0000k\u0000-\u0000t\u0000e\u0000s\u0000t\u0000\r\u0000 \u0000#\u0000 \u0000w\u0000e\u0000b\u0000p\u0000a\u0000c\u0000k\u0000-\u0000t\u0000e\u0000s\u0000t\u0000\r\u0000 \u0000",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -25,5 +25,13 @@
     "webpack": "^5.106.2",
     "webpack-cli": "^7.0.2",
     "webpack-dev-server": "^5.2.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/racenkai123/webpack-homework.git"
+  },
+  "bugs": {
+    "url": "https://github.com/racenkai123/webpack-homework/issues"
+  },
+  "homepage": "https://github.com/racenkai123/webpack-homework#readme"
 }
